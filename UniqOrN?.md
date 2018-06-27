@@ -1,4 +1,4 @@
-“My thesis for what’s happening here is that we are codifying, in open source software, the mathematics of quantum computing” — Will Zeng 
+> “My thesis for what’s happening here is that we are codifying, in open source software, the mathematics of quantum computing” — Will Zeng 
 
 ## AB1QUS
 Quantum calculator
