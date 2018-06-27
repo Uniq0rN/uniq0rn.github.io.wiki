@@ -1,37 +1,34 @@
 “My thesis for what’s happening here is that we are codifying, in open source software, the mathematics of quantum computing” — Will Zeng 
 
-AB1QUS
+## AB1QUS
 Quantum calculator
 
-BLO|CH>AIN
+## BLO|CH>AIN
 Quantum blockchain(s)
 
-DUCK DUCK QUARK!
+## DUCK DUCK QUARK!
 Game studio + quantum gamification / mechanism design
 
-ECILA
+## ECILA
 Quantum intelligence
 
-HCRAES
+## HCRAES
 Backward search engine
 
-INTERQOM
+## INTERQOM
 Quantum communication platform (QMS, QMAIL, ETQ.)
 
-Q-HOLE
-Quantum trend forecasting & consulting
-
-QHOST
+## QHOST
 Quantum Holographic Optical Spooky Technology
 
-QLOCH
+## QLOCH
 Quantum clock (QST — Quantum Standard Time)
 
-QLOUD
+## QLOUD
 Cloud based quantum computer + operating system (QOS)
 
-QLOUT
+## QLOUT
 Quantum cryptocurrency
 
-QMEGA
+## QMEGA
 Quantum supercomputer
